@@ -156,26 +156,26 @@ export default function QuizEditor() {
 
       {/* TABS */}
       <Nav variant="tabs" activeKey={activeTab}>
-        <Nav.Item>
-          <Nav.Link
-            eventKey="details"
-            onClick={() => setActiveTab("details")}
-          >
-            Details
-          </Nav.Link>
-        </Nav.Item>
+  <Nav.Item key="details-tab">
+    <Nav.Link
+      eventKey="details"
+      onClick={() => setActiveTab("details")}
+    >
+      Details
+    </Nav.Link>
+  </Nav.Item>
 
-        {!isNew && (
-          <Nav.Item>
-            <Nav.Link
-              eventKey="questions"
-              onClick={goToQuestions}
-            >
-              Questions
-            </Nav.Link>
-          </Nav.Item>
-        )}
-      </Nav>
+  {!isNew && (
+    <Nav.Item key="questions-tab">
+      <Nav.Link
+        eventKey="questions"
+        onClick={goToQuestions}
+      >
+        Questions
+      </Nav.Link>
+    </Nav.Item>
+  )}
+</Nav>
 
       {/* DETAILS TAB */}
       {activeTab === "details" && (
